@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "textbook-tutor",
+  "description": "小学到初中九科教材辅导：按科目、年级、册别解答知识点、概念定义、公式法则、作图与实验规范、答题方法和复习提纲，配套数学、语文、英语、物理、化学、道德与法治、历史、地理、生物细化手册。",
+  "extensions": {
+    "com.doubao": {
+      "displayName": { "zh": "中小学教材辅导" },
+      "displayDescription": { "zh": "覆盖小学至初中九科教材的知识点、定义、公式、作图与答题规范，按科目、年级、册别进行辅导答疑和复习梳理。", "en": "Textbook tutoring for grades 1-9 across nine subjects: concepts, formulas, diagramming and answer standards, organized by subject, grade and volume." },
+      "icon": "./com.doubao/assets/icon.png",
+      "isMinorIncluded": "true",
+      "privacyPolicyUrl": "https://xiaomo-to-make-ai-beter.github.io/textbook-tutor-policy/"
+    }
+  }
+}
